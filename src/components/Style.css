@@ -1,0 +1,300 @@
+/* ==========================
+   General Body / Layout
+========================== */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  color: #131110;
+  
+}
+
+.f{
+  display: flex;
+}
+
+.lo{
+  margin-top: 30px;
+}
+
+
+.mainb{
+  display: flex;
+  gap: 30px;
+}
+
+.fd{
+   border: #66b032;
+  width:370px;
+  height: 250px;
+   margin-left: 5%; 
+  background-color: #edf3eb;
+  margin-top: 30px;
+  gap: 80px;
+  border-radius: 30px;
+}
+
+
+.vd{
+  border: #66b032;
+  width:370px;
+  height: 250px;
+   margin-left: 10%; 
+  background-color: #edf3eb;
+  margin-top: 30px;
+  gap: 80px;
+  border-radius: 30px;
+
+}
+
+.bd{
+   border: #66b032;
+  width:270px;
+  height: 250px;
+  margin-right: 20%;
+  background-color: #edf3eb;
+margin-left: 50px;
+margin-top:30px ;
+border-radius:30px ;
+}
+
+.m{
+  display: flex;
+  /* justify-content: space-around; */
+}
+
+
+.log{
+  width: 40%;
+  margin-left: 30%;
+  border: #66b032 solid  ;
+  box-shadow: 0 0px 20px 20px #66b032;
+  margin-top: 10%;
+  border-radius: 49px;
+}
+
+/* Center container for forms */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* ==========================
+   Headings
+========================== */
+h1, h2, h3 {
+  margin-bottom: 1rem;
+}
+
+h1 {
+  color: #0075a8;
+  font-size: 2.5rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+h2 {
+  color: #66b032;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+
+
+.card-green {
+  background-color: #f0f9f0;
+  color: #66b032;
+}
+
+
+
+.vo{
+  width: 30%;
+  height: 50%;
+  
+
+}
+
+.btnv{
+   padding: 0.7rem 1.5rem;
+  border-radius: 1rem;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+   background-color: #0075a8;
+  color: white;
+  margin-left: 230px;
+  align-items: center;
+
+}
+
+.card-blue {
+  background-color: #f0f8ff;
+  color: #0075a8;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ==========================
+   Buttons
+========================== */
+.btnd {
+  padding: 0.7rem 1.5rem;
+  border-radius: 1rem;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+   background-color: #0075a8;
+  color: white;
+  margin-left: 230px;
+}
+
+.sign{
+  margin-left: 150px;
+  color: #66b032;
+}
+
+.btn-green {
+  background-color: #66b032;
+  color: white;
+}
+
+.btn-blue {
+  background-color: #0075a8;
+  color: white;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.left{
+ 
+  /* width: 30px; */
+
+  margin: 0;
+  padding: 0;
+}
+
+.img{
+  width:700px;
+  height: 500px;
+ 
+  
+}
+
+.right{
+  margin-top: 2%;
+  border: #131110 solid; 
+  border-radius: 3%;
+  margin-right: 4%;
+  margin-bottom: 4%;
+ background: linear-gradient(to bottom, #66b032,  white);
+
+}
+
+
+.lr{
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+/* ==========================
+   Form Inputs
+========================== */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea {
+   width: 450px;
+    padding: 0.8rem; 
+  border-radius: 1rem;
+  border: 1px solid #ccc;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  margin-left: 10px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease; 
+} 
+
+input:focus,
+textarea:focus {
+  border-color: #0075a8;
+  box-shadow: 0 0 5px rgba(0, 117, 168, 0.5);
+}
+
+/* ==========================
+   Forms and containers
+========================== */
+.form-container {
+  background-color: #f9f9f9;
+  padding: 2rem;
+  border-radius: 2rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* ==========================
+   Dashboard Grid
+========================== */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+
+@media (min-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ==========================
+   Text Links
+========================== */
+.link {
+  color: #66b032;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.link-blue {
+  color: #0075a8;
+}
+
+/* ==========================
+   Misc
+========================== */
+.text-center {
+  text-align: center;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mt-8 {
+  margin-top: 2rem;
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-8 {
+  margin-bottom: 2rem;
+}
